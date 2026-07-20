@@ -1,4 +1,4 @@
-# ReactJS-NestJS Blog App
+# ReactJS-NestJS & Postgresql Blog App
 
 A full-stack blog application built with React.js frontend and NestJS backend, featuring user management, posts, and comments functionality.
 
